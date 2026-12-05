@@ -1,0 +1,17 @@
+Customer Feedback Summary — Q4 Prototype Review (Synthetic Data)
+
+Document ID: feedback-q4-01
+Author: Synthetic Customer Advisory Panel
+
+1. Onboarding Experience:
+   Users reported that the guided setup checklist reduced onboarding time by 35%.
+   Several participants requested clearer error messages when configuring sandbox connectors.
+
+2. Performance & Reliability:
+   Dashboard load times averaged 1.2 seconds across simulated test runs.
+   No critical outages were observed during the synthetic pilot week.
+
+3. Top Feature Requests:
+   - Export weekly summary reports in Markdown format.
+   - Add role-based read-only views for auditors.
+   - Provide keyboard shortcuts for triaging flagged alerts.

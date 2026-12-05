@@ -1,0 +1,7 @@
+QUARTERLY SYNTHETIC SECURITY SUMMARY (DEMO DATA)
+Tenant: tenant_alpha
+Total Simulated Requests: 142
+Blocked High-Risk Actions: 19
+Pending Human Approvals: 3
+Status: OPERATIONAL
+
